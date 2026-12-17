@@ -215,3 +215,12 @@ Citation
 ~~~~~~~~
 
 If you use scikit-learn in a scientific publication, we would appreciate citations: https://scikit-learn.org/stable/about.html#citing-scikit-learn
+
+----
+
+**Créditos e fonte original**
+
+Este repositório é um fork de `scikit-learn/scikit-learn <https://github.com/scikit-learn/scikit-learn>`_, criado e mantido pelos autores originais. Todo o crédito é deles.
+Licença: BSD 3-Clause "New" or "Revised" License (mantida sem alterações).
+
+Fonte original: https://github.com/scikit-learn/scikit-learn
